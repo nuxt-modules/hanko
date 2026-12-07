@@ -68,7 +68,7 @@
     "h3": "1.15.11",
     "hookable": "6.1.2",
     "nuxt": "4.7.1",
-    "playwright": "1.65.1",
+    "playwright": "1.65.2",
     "vitest": "5.1.2"
   },
   "devEngines": {
@@ -79,7 +79,7 @@
     },
     "packageManager": {
       "name": "pnpm",
-      "version": "12.23.0",
+      "version": "12.26.0",
       "onFail": "download"
     }
   }
