@@ -9,20 +9,13 @@ allowBuilds:
 
 minimumReleaseAgeExclude:
   - "@nuxt/*"
-  - nuxt-nightly
-  - nuxt@4.6.1
+  - nitro@3.0.261221-rc
+  - env-runner@0.3.13
 
 overrides:
   "@nuxtjs/hanko": "workspace:*"
   "@nuxtjs/hanko>@nuxt/kit": "^4.6.1"
   nuxt-hanko-playground>nuxt: 4.7.1
-  nuxt-hanko-playground-nuxt5>nuxt: npm:nuxt-nightly@5x
-  "nuxt-nightly>@nuxt/kit": npm:@nuxt/kit-nightly@5x
-  "nuxt-nightly>@nuxt/schema": npm:@nuxt/schema-nightly@5x
-  "nuxt-nightly>@nuxt/vite-builder": npm:@nuxt/vite-builder-nightly@5x
-  "nuxt-nightly>@nuxt/nitro-server": npm:@nuxt/nitro-server-nightly@5x
-  "@nuxt/vite-builder-nightly>@nuxt/kit": npm:@nuxt/kit-nightly@5x
-  "@nuxt/nitro-server-nightly>@nuxt/kit": npm:@nuxt/kit-nightly@5x
 
 shamefullyHoist: true
 
